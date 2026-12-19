@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">CubeSense</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_calculator">Net &amp; Math</string>
+    <string name="nav_history">Log</string>
+
+    <string name="status_camera_live">CAMERA LIVE</string>
+    <string name="status_camera_off">SENSOR MODE</string>
+    <string name="status_box_covered">MUG COVERED</string>
+    <string name="status_open_view">CLEAR VIEW</string>
+    <string name="status_exact_lock">EXACT LOCK</string>
+    <string name="status_estimated">UNCERTAIN</string>
+
+    <string name="action_enable_camera">Enable Live Camera</string>
+    <string name="action_set_faces">Calibrate</string>
+    <string name="action_lock_mug">Lock Open Die</string>
+    <string name="action_clear_mug">Release Mug</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_log_score">Log Top</string>
+    <string name="action_auto_track">Auto Motion</string>
+    <string name="action_xray_mode">X-Ray</string>
+    <string name="action_box_overlay">Mug Shell</string>
+    <string name="action_mini_cube">Mini 3D</string>
+    <string name="action_flip_up">Flip Up</string>
+    <string name="action_flip_down">Flip Down</string>
+    <string name="action_roll_left">Roll Left</string>
+    <string name="action_roll_right">Roll Right</string>
+    <string name="action_spin_ccw">Spin CCW</string>
+    <string name="action_spin_cw">Spin CW</string>
+    <string name="action_mark_shake">Simulate Shake</string>
+    <string name="action_clear_log">Clear</string>
+    <string name="action_apply">Apply Orientation</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_switch_camera">Switch Camera</string>
+    <string name="action_toggle_torch">Toggle Flash</string>
+
+    <string name="face_top">TOP</string>
+    <string name="face_bottom">BOT</string>
+    <string name="face_front">FRONT</string>
+    <string name="face_back">BACK</string>
+    <string name="face_left">LEFT</string>
+    <string name="face_right">RIGHT</string>
+
+    <string name="camera_permission_title">Live Camera Motion Tracking</string>
+    <string name="camera_permission_body">Keep the camera active to detect box cover occlusion and track directional movement vectors. You can also track rolls immediately using phone sensors and manual flips.</string>
+    <string name="uncertain_hint">Box rattled — exact hidden bounce inside an opaque cover cannot be verified optically. Opposite faces always sum to 7; recalibrate when revealed.</string>
+    <string name="exact_hint">All 6 faces locked via 3D rotation math. Every flip updates hidden sides deterministically.</string>
+    <string name="covered_hint">Darkness detected — box cover mode active. Tracking shifts by movement vector and phone sensors.</string>
+</resources>

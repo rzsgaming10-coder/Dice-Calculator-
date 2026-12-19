@@ -1,0 +1,6 @@
+{
+  "name": "CubeSense",
+  "description": "Live camera and movement-based 3D dice orientation calculator that tracks all six faces even when covered by a box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
